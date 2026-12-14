@@ -1,0 +1,38 @@
+name: 發佈部落格到 GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # 完整歷史，讓 Quartz 用 git 算出建立／修改日期
+      - uses: quartz-community/action@v1
+        with:
+          directory: content
+          # 自動用「帳號.github.io/repo名稱」當網址；改用自訂網域時換成你的網域
+          base-url: ${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

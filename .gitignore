@@ -1,0 +1,15 @@
+# Obsidian 個人介面狀態（不需要上傳）
+content/.obsidian/workspace*.json
+content/.obsidian/cache
+content/.trash/
+
+# 不想公開的筆記放這裡，連 GitHub 都不會上傳
+content/private/
+
+# Quartz 本機預覽產物
+public/
+.quartz-cache/
+.quartz-action.config.yaml
+node_modules/
+.DS_Store
+Thumbs.db

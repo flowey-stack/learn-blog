@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jackyzha0/quartz/v5/quartz/plugins/quartz-plugins.schema.json
+# 只寫「和 Quartz 預設不同」的設定，其餘沿用官方預設，Quartz 升級時自動跟上。
+extends: default
+configuration:
+  pageTitle: 網工班學習歷程
+  locale: zh-TW
+  analytics: null   # 不載入任何流量統計
+  # baseUrl 由 .github/workflows/deploy.yml 自動帶入，這裡不用填
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - .trash
+  # 只公開「有被文章引用」的圖片／附件，沒用到的不會上網
+  publishAssets: referenced
+  theme:
+    typography:
+      header: Noto Sans TC
+      body: Noto Sans TC
+      code: IBM Plex Mono
