@@ -5,7 +5,7 @@ tags:
   - wiki
   - 系統/aws
   - 網路/vpc
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 > [!info] 一句話定義
@@ -18,7 +18,9 @@ updated: 2026-12-30
 
 ## 出現在哪些文章
 - [[05-vpc|5. VPC 網路]]：提到此概念
+- [[rds-02-create|2. 建立]]：RDS 的網路架構
 
 ## 相關概念
 - [[aws-ec2|Amazon EC2]]
 - [[aws-s3|Amazon S3]]
+- [[aws-rds|Amazon RDS]]

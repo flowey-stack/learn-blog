@@ -49,10 +49,10 @@ tags:
 | 概念 | 一句話 | 相關文章數 |
 | --- | --- | --- |
 | [[aws-s3\|Amazon S3]] | AWS 的物件儲存服務，把檔案（Object）放在 Bucket 裡。 | 3 |
-| [[aws-vpc\|Amazon VPC]] | AWS 裡專屬於你的網路；對外服務放公有子網路，資料庫等放私有子網路。 | 1 |
-| [[aws-ec2\|Amazon EC2]] | AWS 的雲端虛擬主機，用 AMI 建立 Instance。 | 2 |
-| [[aws-iam\|AWS IAM]] | 決定 AWS 裡誰能做什麼的權限服務。 | 4 |
-| [[cloudwatch\|Amazon CloudWatch]] | AWS 的監控服務，收集 Metric 與 Log，用 Alarm 發警報、用 Dashboard 畫圖表。 | 2 |
+| [[aws-vpc\|Amazon VPC]] | AWS 裡專屬於你的網路；對外服務放公有子網路，資料庫等放私有子網路。 | 2 |
+| [[aws-ec2\|Amazon EC2]] | AWS 的雲端虛擬主機，用 AMI 建立 Instance。 | 4 |
+| [[aws-iam\|AWS IAM]] | 決定 AWS 裡誰能做什麼的權限服務。 | 7 |
+| [[cloudwatch\|Amazon CloudWatch]] | AWS 的監控服務，收集 Metric 與 Log，用 Alarm 發警報、用 Dashboard 畫圖表。 | 3 |
 | [[cloudtrail\|AWS CloudTrail]] | 記錄誰、何時、對 AWS 做了什麼操作。 | 3 |
 | [[cloudformation\|AWS CloudFormation]] | AWS 的 IaC 服務，讀取設定檔並建立對應的資源（Stack）。 | 2 |
 
@@ -60,7 +60,20 @@ tags:
 
 | 概念 | 一句話 | 相關文章數 |
 | --- | --- | --- |
-| [[prometheus\|Prometheus]] | 開源監控工具，主動抓取 Exporter 的指標。 | 2 |
-| [[postgresql\|PostgreSQL]] | 開源關聯式資料庫。 | 1 |
+| [[prometheus\|Prometheus]] | 開源監控工具，主動抓取 Exporter 的指標。 | 3 |
+| [[postgresql\|PostgreSQL]] | 開源關聯式資料庫。 | 5 |
+
+## AWS 資料庫（RDS）
+
+| 概念 | 一句話 | 相關文章數 |
+| --- | --- | --- |
+| [[aws-rds\|Amazon RDS]] | AWS 代管的關聯式資料庫：AWS 負責主機、安裝、修補和備份，你負責資料、權限和查詢效能。 | 8 |
+| [[rds-iam-auth\|RDS IAM Authentication]] | 用 IAM 身分換取 15 分鐘內有效的 token 登入 RDS，程式裡不用放資料庫密碼。 | 2 |
+| [[secrets-manager\|AWS Secrets Manager]] | 集中保管資料庫帳密，程式需要時才去取，不寫在程式碼或設定檔裡。 | 2 |
+| [[parameter-group\|RDS Parameter group]] | RDS 調整資料庫參數的方式，取代自己架設時改 `postgresql.conf` 或 `ALTER SYSTEM`。 | 5 |
+| [[database-insights\|CloudWatch Database Insights]] | 找出哪些 SQL 最耗資源、卡在哪裡的 RDS 監控工具。 | 1 |
+| [[multi-az\|RDS Multi-AZ]] | 在另一個可用區放備用機，主機故障時自動切換。 | 2 |
+| [[read-replica\|RDS 唯讀副本]] | 非同步複製的副本，用來分擔讀取（讀寫分離）。 | 2 |
+| [[point-in-time-recovery\|Point In Time 還原]] | 用每日備份加異動紀錄，把資料庫還原到保留期間內的任意時間點。 | 1 |
 
 維護紀錄見 [[wiki/log|Wiki 維護紀錄]]。

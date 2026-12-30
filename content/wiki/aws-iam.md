@@ -4,7 +4,7 @@ aliases: [IAM]
 tags:
   - wiki
   - 系統/aws
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 > [!info] 一句話定義
@@ -20,7 +20,11 @@ updated: 2026-12-30
 - [[08-assume-role|8. Assume Role 與應變時間]]：Assume Role 臨時權限
 - [[10-postgresql|10. PostgreSQL 維運]]：提到此概念
 - [[11-human-ai-agent|11. 人與 AI Agent 協作]]：提到此概念
+- [[rds-03-iam-authentication|3. 連線與 IAM Authentication]]：RDS 的 IAM 權限與登入
+- [[rds-04-secrets-manager|4. 帳號密碼的存放方式]]：RDS 的 IAM 權限與登入
+- [[rds-05-permissions-sql|5. 權限與資料操作]]：RDS 的 IAM 權限與登入
 
 ## 相關概念
 - [[cloudtrail|AWS CloudTrail]]
 - [[aws-ec2|Amazon EC2]]
+- [[aws-rds|Amazon RDS]]

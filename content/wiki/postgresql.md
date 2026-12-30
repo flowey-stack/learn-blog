@@ -4,7 +4,7 @@ aliases: []
 tags:
   - wiki
   - 系統/資料庫
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 > [!info] 一句話定義
@@ -17,7 +17,12 @@ updated: 2026-12-30
 
 ## 出現在哪些文章
 - [[10-postgresql|10. PostgreSQL 維運]]：維運八步驟
+- [[rds-01-overview|1. 整體架構]]：RDS for PostgreSQL
+- [[rds-03-iam-authentication|3. 連線與 IAM Authentication]]：RDS for PostgreSQL
+- [[rds-05-permissions-sql|5. 權限與資料操作]]：RDS for PostgreSQL
+- [[rds-07-optimization|7. 優化]]：RDS for PostgreSQL
 
 ## 相關概念
 - [[docker|Docker]]
 - [[aws-iam|AWS IAM]]
+- [[aws-rds|Amazon RDS]]
